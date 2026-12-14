@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Quick Notes — a simple space to capture ideas, tasks and reminders.">
+  <title>Quick Notes — Your daily workspace</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="nav"><div class="nav-inner"><a class="brand" href="/" aria-label="Quick Notes home"><span class="logo" aria-hidden="true">✳</span> quick<span>notes.</span></a><span class="nav-label">YOUR DAILY WORKSPACE</span></div></header>
+  <main class="wrap">
+    <section class="hero"><div class="eyebrow"><span class="dot"></span> A LITTLE SPACE FOR BIG IDEAS</div><h1>Make a note<span>.</span></h1><p>Capture the things worth remembering, all in one place.</p></section>
+    <form id="note-form" class="composer" autocomplete="off">
+      <div class="composer-head"><label for="note-text" id="composer-label">New note</label><span class="subtle">Just write. We'll keep it here.</span></div>
+      <textarea id="note-text" name="text" rows="4" maxlength="500" placeholder="What's on your mind?" required></textarea>
+      <div class="composer-row"><div class="counter"><span id="chars">0 / 500</span><span class="shortcut">Ctrl / ⌘ + Enter</span></div><div class="actions"><button type="button" id="cancel" class="secondary" hidden>Cancel</button><button type="submit" id="save">＋ Save note</button></div></div>
+    </form>
+    <p class="error" id="form-error" role="alert" hidden></p>
+    <p class="status" id="status" role="status" hidden></p>
+    <section class="collection" aria-labelledby="collection-title"><div class="section-head"><div><h2 id="collection-title">Your notes</h2><p class="muted" id="count" aria-live="polite">Loading notes…</p></div><div class="search"><label class="visually-hidden" for="search">Search notes</label><span aria-hidden="true">⌕</span><input type="search" id="search" placeholder="Search notes…"></div></div>
+    <ul id="notes" class="notes"></ul>
+    <div class="empty" id="empty" hidden><span aria-hidden="true" class="empty-icon">✎</span><h3 id="empty-title">Nothing here yet</h3><p id="empty-message">Your first note is just a thought away.</p></div>
+    <div class="empty" id="load-error" hidden><h3>Couldn't load your notes</h3><p>Check your connection or whether the server is running.</p><button type="button" id="retry" class="secondary">Try again</button></div></section>
+    <footer>QUICK NOTES <span>•</span> A simple full-stack workspace. <span>•</span> Shared demo — avoid private information.</footer>
+  </main>
+</body></html>
