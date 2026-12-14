@@ -1,3 +1,5 @@
+**Live Demo:** https://quick-notes-ht4s.onrender.com
+
 # Quick Notes
 
 **Live app:** Not deployed yet — replace this line with the actual public Render URL after deployment.
